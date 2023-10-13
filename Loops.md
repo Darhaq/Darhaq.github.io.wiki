@@ -18,9 +18,11 @@ for(int i = 0; i < name.Length; i++)
 ```
 
 ## For loop that says/spells name backwards
+```csharp
 string text = "Darab";
 
 for(int i = text.Length - 1; i >= 0; i--)
 {
     Console.WriteLine(text[i]);
 }
+```
