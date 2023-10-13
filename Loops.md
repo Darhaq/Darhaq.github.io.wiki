@@ -73,3 +73,19 @@ At the end of the loop, sum holds the result of our calculation.
 - Notice that the last Console.WriteLine statement is out of the while scope.
 
 # Do while loops
+The do while loop is a variant of the while loop but with one important difference.
+
+This loop will execute the code block once, before checking if the condition is true, and then it will repeat the loop as long as the condition is true. This means that do while is guaranteed to run at least once, even with a false condition.
+
+For example:
+
+```csharp
+int i = 5;
+
+do
+{
+    Console.WriteLine(i);
+    i++;
+} while (i < 5);
+
+- The condition is tested after the first iteration, that's why the code inside it is executed once. The while loop with the same conditions will not output anything in this case.
