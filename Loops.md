@@ -87,5 +87,12 @@ do
     Console.WriteLine(i);
     i++;
 } while (i < 5);
-
+```
 - The condition is tested after the first iteration, that's why the code inside it is executed once. The while loop with the same conditions will not output anything in this case.
+
+## In Conclusion
+Both for and while can be used to accomplish the same task.
+
+The for loop is usually used when the number of times we need to run the loop is known.
+
+The while loop is used when the condition of the loop is more complex and the number of times it runs is based on the expression in the loop. 
