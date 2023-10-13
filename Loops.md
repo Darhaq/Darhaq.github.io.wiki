@@ -26,3 +26,50 @@ for(int i = text.Length - 1; i >= 0; i--)
     Console.WriteLine(text[i]);
 }
 ```
+
+# While loops
+A while loop statement repeatedly executes a target statement as long as a given condition is true.
+
+Example 👇:
+
+```csharp
+int x = 5;
+
+while(x>0)
+{
+    Console.WriteLine(x);
+    x--;
+}
+```
+The while loops check for the condition x > 0. If it evaluates to true, it executes the statements within its body. Then it checks for the statement again and repeats.
+
+- The code above will output the numbers 3 to 1, and then stop, as the condition will become false, after x reaches 0.
+
+The line x--; is important, as without it the condition would never become false and the loop would run forever. 
+
+Each time the loop runs, 1 is subtracted from x.
+
+## While loops continued
+You can perform calculations and other operations in loops.
+
+For example, let's calculate the sum of the numbers from 1 to 100 and output it:
+
+```csharp
+int sum = 0;
+int num = 100;
+
+while(num>=0)
+{
+    sum+=num;
+    num--;
+}
+
+Console.WriteLine(sum);
+```
+We add the value of num to sum each time the loop runs, and then decrease the num value by 1.
+
+At the end of the loop, sum holds the result of our calculation.
+
+- Notice that the last Console.WriteLine statement is out of the while scope.
+
+# Do while loops
