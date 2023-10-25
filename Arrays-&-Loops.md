@@ -66,3 +66,89 @@ The foreach loop iterates through the array a and assigns the value of the curre
 - The data type of the variable in the foreach loop should match the type of the array elements.
 Often the keyword var is used as the type of the variable, as in: foreach (var k in a). The compiler determines the appropriate type for var.
 
+## Arrays 
+The following code uses a foreach loop to calculate the sum of all the elements of an array: 
+
+```csharp
+int[ ] arr = {11, 35, 62, 555, 989};
+int sum = 0; 
+
+foreach (int x in arr) {
+  sum += x;
+}
+
+Console.WriteLine(sum);
+```
+To review, we declared an array and a variable sum that will hold the sum of the elements.
+
+Next, we utilized a foreach loop to iterate through each element of the array, adding the corresponding element's value to the sum variable.
+
+- The Array class provides some useful methods that will be discussed in the coming lessons.
+
+## Practice
+Before:
+```csharp
+using System;
+using System.Collections.Generic;
+using System.Diagnostics;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace SoloLearn
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int[] numbers = new int[5];
+            int count = 0;
+            while (count <5)
+            {
+                numbers[count] = Convert.ToInt32(Console.ReadLine());
+                count++;
+            }
+            //your code goes here
+```
+After:
+```csharp
+using System;
+using System.Collections.Generic;
+using System.Diagnostics;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace SoloLearn
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int[] numbers = new int[5];
+            int count = 0;
+            while (count <5)
+            {
+                numbers[count] = Convert.ToInt32(Console.ReadLine());
+                count++;
+            }
+            //your code goes here
+            
+            // Initialize a variable to store the sum of even numbers
+            int evenSum = 0;
+            
+            // Loop through the array and calculate the sum of even numbers
+            for (int i = 0; i < numbers.Length; i++)
+            {
+                if (numbers[i] % 2 == 0) // Check if the number is even
+                {
+                    evenSum += numbers[i]; // Add the even number to the sum
+                }
+            }
+            
+            // Output the sum of even numbers
+            Console.WriteLine(evenSum);
+        }
+    }
+}
+```
